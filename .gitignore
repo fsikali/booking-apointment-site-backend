@@ -52,7 +52,4 @@ contract.prisma
 
 prisma-8.md 
 
-pnpm-lock.yaml
-pnpm-workspace.yaml
-
 .gitattributes
